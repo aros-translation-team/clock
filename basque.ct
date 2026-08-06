@@ -1,4 +1,4 @@
-## version $VER: clock.catalog 2.0 (16.02.2021)
+## version $VER: clock.catalog 2.0 (06.08.2026)
 ## codeset 0
 ## language euskara
 ;
@@ -10,7 +10,15 @@ MSG_WINDOW_TITLE
 Erlojua
 ; Clock
 ;
+MSG_DESCRIPTION
+Wandererren erlojua
+; Wanderer Clock
+;
 MSG_OK
 Ados
 ; Ok
+;
+MSG_ERROR_DISKOBJECT
+Akatsa: Ezin da disko-objektua sortu
+; Error: Can't create diskobject
 ;

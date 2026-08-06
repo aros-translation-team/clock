@@ -1,4 +1,4 @@
-## version $VER: clock.catalog 2.0 (30.03.2016)
+## version $VER: clock.catalog 2.0 (06.08.2026)
 ## codeset 0
 ## language svenska
 ;
@@ -10,7 +10,15 @@ MSG_WINDOW_TITLE
 Klocka
 ; Clock
 ;
+MSG_DESCRIPTION
+Wanderer-klocka
+; Wanderer Clock
+;
 MSG_OK
 Okej
 ; Ok
+;
+MSG_ERROR_DISKOBJECT
+Fel: Kan inte skapa diskobjekt
+; Error: Can't create diskobject
 ;
