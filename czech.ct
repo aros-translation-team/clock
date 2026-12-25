@@ -1,4 +1,4 @@
-## version $VER: clock.catalog 2.0 (30.03.2016)
+## version $VER: clock.catalog 3.0 (25.12.2026)
 ## language czech
 ## codeset 5
 ;
@@ -22,4 +22,36 @@ OK
 MSG_ERROR_DISKOBJECT
 Nelze vytvoøit objekt disk.
 ; Error: Can't create diskobject
+;
+MSG_MENU_PROJECT
+Projekt
+; Project
+;
+MSG_MENU_ANALOG
+Analogové
+; Analog
+;
+MSG_MENU_DIGITAL
+Digitální
+; Digital
+;
+MSG_MENU_QUIT
+Ukonèit
+; Quit
+;
+MSG_MENU_SETTINGS
+Nastavení
+; Settings
+;
+MSG_MENU_DATE
+Datum
+; Date
+;
+MSG_MENU_SECONDS
+Sekundy
+; Seconds
+;
+MSG_MENU_SAVE
+Ulo¾it nastavení
+; Save Settings
 ;

@@ -1,4 +1,4 @@
-## version $VER: clock.catalog 2.0 (06.08.2026)
+## version $VER: clock.catalog 3.0 (25.12.2026)
 ## codeset 0
 ## language euskara
 ;
@@ -21,4 +21,36 @@ Ados
 MSG_ERROR_DISKOBJECT
 Akatsa: Ezin da disko-objektua sortu
 ; Error: Can't create diskobject
+;
+MSG_MENU_PROJECT
+Proiektua
+; Project
+;
+MSG_MENU_ANALOG
+Analogikoa
+; Analog
+;
+MSG_MENU_DIGITAL
+Digitala
+; Digital
+;
+MSG_MENU_QUIT
+Atera
+; Quit
+;
+MSG_MENU_SETTINGS
+Ezarpenak
+; Settings
+;
+MSG_MENU_DATE
+Data
+; Date
+;
+MSG_MENU_SECONDS
+Segundoak
+; Seconds
+;
+MSG_MENU_SAVE
+Ezarpenak gorde
+; Save Settings
 ;

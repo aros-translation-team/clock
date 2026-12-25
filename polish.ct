@@ -1,4 +1,4 @@
-## version $VER: clock.catalog 2.0 (30.03.2016)
+## version $VER: clock.catalog 3.0 (25.12.2026)
 ## language polski
 ## codeset 5
 ;
@@ -21,4 +21,36 @@ OK
 MSG_ERROR_DISKOBJECT
 B³±d: nie mo¿na utworzyæ tarczy zegara
 ; Error: Can't create diskobject
+;
+MSG_MENU_PROJECT
+Projekt
+; Project
+;
+MSG_MENU_ANALOG
+Analogowy
+; Analog
+;
+MSG_MENU_DIGITAL
+Cyfrowy
+; Digital
+;
+MSG_MENU_QUIT
+Zakoñcz
+; Quit
+;
+MSG_MENU_SETTINGS
+Ustawienia
+; Settings
+;
+MSG_MENU_DATE
+Data
+; Date
+;
+MSG_MENU_SECONDS
+Sekundy
+; Seconds
+;
+MSG_MENU_SAVE
+Zapisz ustawienia
+; Save Settings
 ;

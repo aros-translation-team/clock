@@ -1,4 +1,4 @@
-## version $VER: clock.catalog 2.0 (30.03.2016)
+## version $VER: clock.catalog 3.0 (25.12.2026)
 ## language norsk
 ## codeset 0
 ;
@@ -22,4 +22,36 @@ Ok
 MSG_ERROR_DISKOBJECT
 Klarte ikke opprettet diskobjektet
 ; Error: Can't create diskobject
+;
+MSG_MENU_PROJECT
+Prosjekt
+; Project
+;
+MSG_MENU_ANALOG
+Analog
+; Analog
+;
+MSG_MENU_DIGITAL
+Digital
+; Digital
+;
+MSG_MENU_QUIT
+Avslutt
+; Quit
+;
+MSG_MENU_SETTINGS
+Innstillinger
+; Settings
+;
+MSG_MENU_DATE
+Dato
+; Date
+;
+MSG_MENU_SECONDS
+Sekunder
+; Seconds
+;
+MSG_MENU_SAVE
+Lagre innstillinger
+; Save Settings
 ;

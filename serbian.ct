@@ -1,4 +1,4 @@
-## version $VER: clock.catalog 2.0 (06.08.2026)
+## version $VER: clock.catalog 3.0 (25.12.2026)
 ## language srpski
 ## codeset 8
 ;
@@ -21,4 +21,36 @@ Ok
 MSG_ERROR_DISKOBJECT
 Greçka: Ne mogu da napravim diskobject
 ; Error: Can't create diskobject
+;
+MSG_MENU_PROJECT
+Projekat
+; Project
+;
+MSG_MENU_ANALOG
+Analogni
+; Analog
+;
+MSG_MENU_DIGITAL
+Digitalni
+; Digital
+;
+MSG_MENU_QUIT
+IzaÐi
+; Quit
+;
+MSG_MENU_SETTINGS
+Podeçavanja
+; Settings
+;
+MSG_MENU_DATE
+Datum
+; Date
+;
+MSG_MENU_SECONDS
+Sekunde
+; Seconds
+;
+MSG_MENU_SAVE
+Snimi podeçavanja
+; Save Settings
 ;

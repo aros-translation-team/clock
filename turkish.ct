@@ -1,4 +1,4 @@
-## version $VER: clock.catalog 2.0 (16.12.2020)
+## version $VER: clock.catalog 3.0 (25.12.2026)
 ## language türkçe
 ## codeset 12
 ;
@@ -22,4 +22,36 @@ Tamam
 MSG_ERROR_DISKOBJECT
 Hata: Disk nesnesi oluþturulamýyor
 ; Error: Can't create diskobject
+;
+MSG_MENU_PROJECT
+Proje
+; Project
+;
+MSG_MENU_ANALOG
+Analog
+; Analog
+;
+MSG_MENU_DIGITAL
+Dijital
+; Digital
+;
+MSG_MENU_QUIT
+Çýkýþ
+; Quit
+;
+MSG_MENU_SETTINGS
+Ayarlar
+; Settings
+;
+MSG_MENU_DATE
+Tarih
+; Date
+;
+MSG_MENU_SECONDS
+Saniye
+; Seconds
+;
+MSG_MENU_SAVE
+Ayarlarý kaydet
+; Save Settings
 ;

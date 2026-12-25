@@ -14,3 +14,27 @@ Ok
 MSG_ERROR_DISKOBJECT (//)
 Error: Can't create diskobject
 ;
+MSG_MENU_PROJECT (//)
+Project
+;
+MSG_MENU_ANALOG (//)
+Analog
+;
+MSG_MENU_DIGITAL (//)
+Digital
+;
+MSG_MENU_QUIT (//)
+Quit
+;
+MSG_MENU_SETTINGS (//)
+Settings
+;
+MSG_MENU_DATE (//)
+Date
+;
+MSG_MENU_SECONDS (//)
+Seconds
+;
+MSG_MENU_SAVE (//)
+Save Settings
+;
